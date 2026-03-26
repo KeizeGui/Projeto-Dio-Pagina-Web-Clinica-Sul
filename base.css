@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com');
+
+html, body {
+    margin: 0;
+}
+body {
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+}
+
+.wrapper {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    background-color: aquamarine;
+
+    .main {
+    display: flex;
+    flex-flow: column;
+    width: 100%;
+    }
+    .menu {
+    width: 10%;
+    height: 1130px;
+    background-color: #cef9ff;
+    align-content: center;
+    border: 1px solid black;
+    border-radius: 4px;
+    }
+    .menu {
+    width: 250px;
+    }
+
+    .menu a {
+    font-size: clamp(18px, 2vw, 32px);
+    }
+
+    .header {
+    background-color: #cef9ff;
+    border: 1px solid black;
+    border-radius: 4px;
+    height: 600px;
+    }
+    .content {
+    background-color: #cef9ff;
+    border: 1px solid black;
+    border-radius: 4px;
+    padding: 10px;
+    align-content: center;
+    min-height: 300px;
+    padding: 20px;
+    font-family: 'Montserrat', sans-serif;
+    height: 100%;
+    width: 100%;
+    }
+    
+
+    .table_content {
+    background-color: #cef9ff;
+    padding: 10px;
+    align-content: center;
+    min-height: 300px;
+    padding: 20px;
+    font-family: 'Montserrat', sans-serif;
+    height: 100%;
+    width: 100%;
+    caption {
+        font-size: 32px;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+    table {
+        border: 1px solid black;
+        border-collapse: collapse;
+        width: 90%;
+        height: 80%;
+        padding: 10px;
+        margin: 0 auto;
+        td, th {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 20px;
+        } 
+    }
+    }
+    .footer {
+    background-color: #cef9ff;
+    width: 100%;
+    border: 1px solid black;
+    border-radius: 4px;
+    padding: 15px;
+    text-align: center;
+    font-size: 10px;
+
+    }
+}
